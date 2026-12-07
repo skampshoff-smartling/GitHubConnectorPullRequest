@@ -1,4 +1,5 @@
 {
     "testImport": "Hello, this is a test of importing translations again.",
-    "testImport2": "Hi, this is another test of importing translations."
+    "testImport2": "Hi, this is another test of importing translations.",
+    "testImport3": "Just another test of importing translations."
 }
